@@ -1,0 +1,1 @@
+Each creature can have up to 3 types.
