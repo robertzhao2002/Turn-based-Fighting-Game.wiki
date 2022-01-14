@@ -1,0 +1,1 @@
+Damage is calculated based on the user-creature's attack stat, the opponent-creature's defense stat, and type matchups. 
