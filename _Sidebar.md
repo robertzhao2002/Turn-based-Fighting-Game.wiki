@@ -6,4 +6,4 @@
 * Items
 * Stats
 * [Type Matchup](https://github.com/robertzhao2002/Turn-based-Fighting-Game/wiki/Type-Matchup)
-* Damage
+* [Damage](https://github.com/robertzhao2002/Turn-based-Fighting-Game/wiki/Damage)
