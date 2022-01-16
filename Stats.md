@@ -1,0 +1,1 @@
+Creatures have 4 stats: hit points (HP), attack (ATK), defense (DEF), and speed (SPD).
