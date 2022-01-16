@@ -1,1 +1,1 @@
-Each creature can have up to 3 types.
+Each creature can have up to 3 types. Each move has a type as well. The damage that a move does on a creature is the product of all the interactions between the move's type and the creature's type(s).
